@@ -1,0 +1,19 @@
+{
+  "version": "v0.2",
+  "seed": 20261002,
+  "folds": 5,
+  "target_month": 24,
+  "target_window": [21, 27],
+  "minimum_support": {"total": 250, "events": 60, "nonevents": 60, "fold_per_class": 5},
+  "bootstrap_replicates": 1000,
+  "minimum_report_cell": 10,
+  "count_rounding": 10,
+  "hgb": {"learning_rate": 0.05, "max_iter": 100, "max_leaf_nodes": 7, "min_samples_leaf": 25, "l2_regularization": 1.0, "early_stopping": false},
+  "logistic_C": 1.0,
+  "mask_group": ["moca"],
+  "temporal_cut_years": [2016, 2018, 2020, 2022],
+  "weight_probability_clip": [0.1, 0.95],
+  "input_batch": "2026-09-29",
+  "curated_cut": "2026-08-10",
+  "administrative_complete_month": "2026-07"
+}

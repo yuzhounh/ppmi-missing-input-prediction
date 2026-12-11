@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+type: software
+title: "Native missing-value handling versus imputation for two-year cognitive-state prediction in Parkinson's disease: a PPMI analysis"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/yuzhounh/ppmi-missing-input-prediction"
+authors:
+  - family-names: Wang
+    given-names: Jing
+    orcid: "https://orcid.org/0000-0002-3286-073X"
+    email: "wangjing@xynu.edu.cn"
+  - family-names: Jin
+    given-names: Yunjie
+  - family-names: Xia
+    given-names: Kunpeng
+  - family-names: Chen
+    given-names: Yanfang
+keywords:
+  - Parkinson's disease
+  - PPMI
+  - missing predictor values
+  - cognitive outcomes
+  - clinical prediction

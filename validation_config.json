@@ -1,0 +1,11 @@
+{
+  "version": "v0.3",
+  "purpose": "Post-v0.2 refitting uncertainty and training-only calibration; original raw A-B remains primary",
+  "bootstrap_replicates": 500,
+  "bootstrap_seed": 20261003,
+  "inner_folds": 3,
+  "inner_seed": 20261003,
+  "calibration": "Unpenalized logistic intercept and slope on inner-OOF clipped raw logits",
+  "minimum_valid_fraction": 0.95,
+  "maximum_agent_runtime_seconds": 1800
+}

@@ -1,0 +1,11 @@
+data/raw/
+data/derived/
+outputs/
+tmp/
+synthetic_example.csv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
